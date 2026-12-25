@@ -5,7 +5,7 @@
     "id": {
       "group": null,
       "name": "TA-lenovo_imm",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     "author": [
       {
@@ -38,7 +38,7 @@
     "releaseNotes": {
       "name": "README",
       "text": "README",
-      "uri": "https://github.com/diogofgm/TA-lenovo_imm"
+      "uri": "https://diogofgm.github.io/TA-lenovo_imm/releasenotes.html"
     }
   },
   "dependencies": null,
